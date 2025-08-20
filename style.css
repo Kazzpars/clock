@@ -1,0 +1,37 @@
+body {
+  background: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExemIzc2xxOXhhcnA0dW05d2QxMjJmODBwa3ExMHJidHFraWxqb3V1MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WUUt2ujWlssvUenOuf/giphy.gif");
+  background-repeat: repeat;
+  color: #96081b; /* biar tetap neon */
+  font-family: "Comic Sans MS", cursive, sans-serif;
+}
+    /* .container {
+      width: 800px;
+      margin: 0 auto;
+      /* background: rgba(0,0,0,0.6); */
+      /* border: 5px ridge #ff00ff;
+      padding: 10px;
+    } */
+   
+    .nav {
+      background: #0000ff;
+      color: #ffff00;
+      text-align: center;
+      padding: 5px;
+      font-weight: bold;
+    }
+    /* .content {
+      background: #111;
+      padding: 15px;
+    } */
+    /* .footer {
+      text-align: center;
+      background: #222;
+      padding: 5px;
+      color: #ff8080;
+    } */
+    .blink {
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
